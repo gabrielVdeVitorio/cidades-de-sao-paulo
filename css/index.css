@@ -1,0 +1,21 @@
+#article h1, h2, h3, p, img, li
+{
+    margin: 20px;
+}
+
+h1
+{
+    font-size: 45px;
+}
+
+#navigation-bar
+{
+    position: fixed;
+    width: 10vh;
+
+}
+
+#navigation-bar a:hover
+{
+    background-color: #0af;
+}
