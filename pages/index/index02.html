@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+    <head>
+        <title>Practing lists</title>
+        <meta charset="UTF-8">
+        <meta name="keywords" content="HTML, CSS, O Descobridor">
+        <meta name="description" content="Página de prática de listas em HTML e estilização em CSS">
+        <meta name="author" content="Gabriel Vitório dos Santos">
+        <meta name="generator" content="Visual Studio Code">
+
+        <link rel="stylesheet" href="../../css/index/index02.css">
+        <link rel="shortcut icon" href="../../img/favicon.ico" type="image/x-icon">
+        
+    </head>
+    <body>
+        <div id="header">
+            <img src="../../img/logo.png">
+            <h1>O Descobridor</h1>
+        </div>
+        <div id="sections">
+        <div id="left-side-content" class="sections">
+            <nav id="navigation-bar">
+                <ol type="i">
+                    <li><a href="#feira">Lista da Feira</a></li>
+                    <li><a href="#mercado">Lista do Mercado</a></li>
+                    <li><a href="#mercado-livre">Lista do Mercado Livre</a></li>
+                </ol>
+            </nav>
+        </div>
+
+        <div id="main-content" class="sections">
+            <div id="feira">
+                <h2>Lista da feira</h2>
+                <ul type="circle">
+                    <li>Maçã<input type="checkbox"></input></li>
+                    <li>Banana<input type="checkbox"></input></li>
+                    <li>Limão<input type="checkbox"></input></li>
+                </ul>
+            </div>
+
+            <div id="mercado">
+                <h2>Lista do mercado</h2>
+                <ul type="disc">
+                    <li>Manteiga<input type="checkbox"></input></li>
+                    <li>Arroz<input type="checkbox"></input></li>
+                    <li>Feijão<input type="checkbox"></input></li>
+                </ul>
+            </div>
+
+            <div id="mercado-livre">
+                <h2>Lista do Mercado Livre</h2>
+                <ol type="A">
+                    <li>Mesa<input type="checkbox"></input></li>
+                    <li>Cadeira<input type="checkbox"></input></li>
+                    <li>Computador<input type="checkbox"></input></li>
+                    <li>Mandolin<input type="checkbox"></input></li>
+                </ol>
+
+                <div id="glossary">
+                    <dl>Glossário de termos apresentados
+                        <dt>Mandolin</dt>
+                        <dd>Um utensílio de cozinha feito para fatiar, "espaguetificar" em cortar em palitos diversos legumes, permitindo fazer o corte de batata frita, chips e "macarrão".</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+
+        <div id="right-side-content" class="sections">
+            <p>Este é um exemplo de página de prática de listas em HTML e estilização em CSS. A página contém três listas diferentes: uma lista da feira, uma lista do mercado e uma lista do Mercado Livre. Cada lista é estilizada de forma diferente, utilizando diferentes tipos de marcadores e numeração.</p>
+        </div>
+        </div>
+    </body>
+</html>
